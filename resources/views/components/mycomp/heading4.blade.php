@@ -1,0 +1,1 @@
+<h4 class="text-2xl font-semibold text-heading text-white mb-3">{{ $slot }}</h4>
